@@ -1,0 +1,81 @@
+﻿.container {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #0b3d2e;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.link {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.active {
+  color: #fff;
+}
+
+.contentArea {
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fb;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 32px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #fff;
+}
+
+.topbarLabel {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.topbarUser {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.logoutButton {
+  background: transparent;
+  border: 1px solid #0b3d2e;
+  color: #0b3d2e;
+  border-radius: 999px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.logoutButton:hover {
+  background: #0b3d2e;
+  color: #fff;
+}
+
+.main {
+  flex: 1;
+  padding: 32px;
+}

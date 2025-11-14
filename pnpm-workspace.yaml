@@ -1,0 +1,8 @@
+packages:
+  - backend
+  - admin-web
+  - rider-app
+  - packages/*
+
+ignoredBuiltDependencies:
+  - esbuild

@@ -1,0 +1,30 @@
+﻿.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.in_progress {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+.completed {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
